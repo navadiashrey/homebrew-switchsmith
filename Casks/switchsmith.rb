@@ -7,7 +7,7 @@ cask "switchsmith" do
   desc "Real-time synthesized mechanical keyboard click sounds for macOS"
   homepage "https://github.com/navadiashrey/switchsmith"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Switchsmith.app"
 
